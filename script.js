@@ -62,7 +62,7 @@ if (stickerCarousel) {
           if (!autoplayPaused && !interactionPaused && !document.hidden) {
                   autoplayTimer = window.setInterval(() => {
                             showSticker(currentSticker + 1);
-                  }, 3500);
+                  }, 2000);
           }
     }
 
