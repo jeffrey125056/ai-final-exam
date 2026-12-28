@@ -269,7 +269,7 @@
     }
 
     .sticker-stage {
-      min-height: 460px;
+      min-height: 510px;
       display: grid;
       place-items: center;
       padding: 24px 24px 76px;
@@ -287,8 +287,8 @@
     }
 
     .sticker-slide img {
-      width: min(100%, 430px);
-      height: 350px;
+      width: min(100%, 500px);
+      height: 400px;
       object-fit: contain;
       filter: drop-shadow(0 14px 14px rgba(55, 45, 37, .1));
     }
@@ -387,7 +387,7 @@
       .featured { padding-bottom: 60px; }
       .stickers { padding-block: 55px 60px; }
       .sticker-showcase { grid-template-columns: 1fr; }
-      .sticker-stage { min-height: 390px; }
+      .sticker-stage { min-height: 510px; }
       .sticker-info { padding: 30px; }
     }
 
@@ -397,8 +397,8 @@
       nav { gap: 16px; }
       nav a { font-size: 12px; }
       .section-heading { align-items: start; flex-direction: column; gap: 8px; }
-      .sticker-stage { min-height: 340px; padding: 18px 18px 70px; }
-      .sticker-slide img { height: 270px; }
+      .sticker-stage { min-height: 420px; padding: 18px 18px 70px; }
+      .sticker-slide img { height: 310px; }
       .sticker-controls { bottom: 16px; }
       .footer-inner { flex-direction: column; gap: 6px; }
     }
