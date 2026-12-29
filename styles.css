@@ -387,7 +387,8 @@
       .featured { padding-bottom: 60px; }
       .stickers { padding-block: 55px 60px; }
       .sticker-showcase { grid-template-columns: 1fr; }
-      .sticker-stage { min-height: 510px; }
+      .sticker-stage { min-height: 480px; }
+      .sticker-slide img { height: 350px; }
       .sticker-info { padding: 30px; }
     }
 
